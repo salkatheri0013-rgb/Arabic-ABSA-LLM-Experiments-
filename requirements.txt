@@ -1,0 +1,13 @@
+# Dependencies inferred from the supplied notebook; compatible releases may vary.
+notebook
+jupyterlab
+numpy
+pandas
+openpyxl
+scikit-learn
+sentence-transformers
+huggingface-hub
+torch
+openai
+matplotlib
+threadpoolctl

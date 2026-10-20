@@ -1,0 +1,31 @@
+# Confidential dataset and all derived data / predictions
+private_data/
+data/
+outputs/
+results/
+artifacts/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.jsonl
+*.parquet
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+# Raw notebook outputs and local secrets
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+.DS_Store
