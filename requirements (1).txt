@@ -1,0 +1,20 @@
+# Dependencies identified for the original research notebook.
+# Original Python version: 3.9.12 (Windows).
+# OpenAI SDK and Hugging Face Hub versions are historically verified.
+# Other version comments are from the 2026-11-29 environment audit;
+# they are not independently verified as the original historical versions.
+# A fresh installation has not been validated end to end.
+notebook
+jupyterlab
+numpy  # audited: 2.0.2
+pandas  # audited: 2.3.3
+openpyxl  # audited: 3.1.5
+scikit-learn  # audited: 1.4.2
+sentence-transformers  # audited: 3.4.1
+huggingface-hub==0.36.2
+torch  # audited: 2.8.0
+openai==2.48.0
+matplotlib  # audited: 3.9.4
+threadpoolctl  # audited: 3.6.0
+# Additional installed packages observed during the audit:
+# transformers: 4.57.6; ipykernel: 6.31.0; jupyter: 1.1.1.
