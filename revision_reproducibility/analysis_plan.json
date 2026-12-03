@@ -1,0 +1,1998 @@
+{
+  "evaluation_reviews": 400,
+  "aspect_order": [
+    "الخدمة",
+    "الطعام",
+    "الغرفة",
+    "المرافق",
+    "المناطق العامة",
+    "الموقع"
+  ],
+  "label_mapping": {
+    "0": "Absent",
+    "1": "Negative",
+    "2": "Neutral",
+    "3": "Positive"
+  },
+  "sentiment_macro_labels": [
+    1,
+    2,
+    3
+  ],
+  "zero_division": 0,
+  "bootstrap_replicates": 10000,
+  "familywise_alpha": 0.05,
+  "sampling": {
+    "zero_vs_few": {
+      "seed": 20260812,
+      "method": "sequential_int64"
+    },
+    "human_vs_llm": {
+      "seed": 20260813,
+      "method": "sequential_int64"
+    },
+    "frequency": {
+      "seed": 20260810,
+      "method": "sequential_int64"
+    },
+    "additional": {
+      "seed": 20261130,
+      "method": "sequential_int64"
+    }
+  },
+  "frequent_indices": [
+    0,
+    2,
+    5
+  ],
+  "minority_indices": [
+    1,
+    3,
+    4
+  ],
+  "groups": {
+    "Zero-shot": [
+      "zero_shot"
+    ],
+    "Random": [
+      "random_seed_11",
+      "random_seed_22",
+      "random_seed_33",
+      "random_seed_44",
+      "random_seed_55"
+    ],
+    "Keyword": [
+      "keyword_fixed_5"
+    ],
+    "Semantic": [
+      "semantic_fixed_5"
+    ],
+    "Human": [
+      "human"
+    ],
+    "Query-dependent": [
+      "query_dependent_5"
+    ],
+    "XLM-RoBERTa": [
+      "xlmr_seed_42",
+      "xlmr_seed_43",
+      "xlmr_seed_44"
+    ],
+    "A_Random": [
+      "A_R_101",
+      "A_R_202",
+      "A_R_303"
+    ],
+    "A_Keyword": [
+      "A_K_101",
+      "A_K_202",
+      "A_K_303"
+    ],
+    "A_Semantic": [
+      "A_S_101",
+      "A_S_202",
+      "A_S_303"
+    ],
+    "zero_shot": [
+      "zero_shot"
+    ],
+    "keyword_fixed_5": [
+      "keyword_fixed_5"
+    ],
+    "random_seed_11": [
+      "random_seed_11"
+    ],
+    "random_seed_22": [
+      "random_seed_22"
+    ],
+    "random_seed_33": [
+      "random_seed_33"
+    ],
+    "random_seed_44": [
+      "random_seed_44"
+    ],
+    "random_seed_55": [
+      "random_seed_55"
+    ],
+    "semantic_fixed_5": [
+      "semantic_fixed_5"
+    ],
+    "A_K_101": [
+      "A_K_101"
+    ],
+    "A_K_202": [
+      "A_K_202"
+    ],
+    "A_K_303": [
+      "A_K_303"
+    ],
+    "A_R_101": [
+      "A_R_101"
+    ],
+    "A_R_202": [
+      "A_R_202"
+    ],
+    "A_R_303": [
+      "A_R_303"
+    ],
+    "A_S_101": [
+      "A_S_101"
+    ],
+    "A_S_202": [
+      "A_S_202"
+    ],
+    "A_S_303": [
+      "A_S_303"
+    ],
+    "B_S_20260806": [
+      "B_S_20260806"
+    ],
+    "B_S_20260807": [
+      "B_S_20260807"
+    ],
+    "C_K_permute": [
+      "C_K_permute"
+    ],
+    "C_K_reverse": [
+      "C_K_reverse"
+    ],
+    "C_R_permute": [
+      "C_R_permute"
+    ],
+    "C_R_reverse": [
+      "C_R_reverse"
+    ],
+    "C_S_permute": [
+      "C_S_permute"
+    ],
+    "C_S_reverse": [
+      "C_S_reverse"
+    ],
+    "query_dependent_5": [
+      "query_dependent_5"
+    ],
+    "xlmr_seed_42": [
+      "xlmr_seed_42"
+    ],
+    "xlmr_seed_43": [
+      "xlmr_seed_43"
+    ],
+    "xlmr_seed_44": [
+      "xlmr_seed_44"
+    ],
+    "human": [
+      "human"
+    ]
+  },
+  "comparison_family_sizes": {
+    "zero_vs_few": 15,
+    "human_vs_llm": 20,
+    "frequency": 24,
+    "sensitivity": 65,
+    "retrieval": 24,
+    "transformer": 30,
+    "zero_frequency": 2
+  },
+  "comparisons": [
+    {
+      "family": "zero_vs_few",
+      "comparison": "Random - Zero-shot",
+      "metric": "acd_macro_f1",
+      "group_a": "Random",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Random - Zero-shot",
+      "metric": "acd_micro_f1",
+      "group_a": "Random",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Random - Zero-shot",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Random",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Random - Zero-shot",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Random",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Random - Zero-shot",
+      "metric": "acd_micro_recall",
+      "group_a": "Random",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Keyword - Zero-shot",
+      "metric": "acd_macro_f1",
+      "group_a": "Keyword",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Keyword - Zero-shot",
+      "metric": "acd_micro_f1",
+      "group_a": "Keyword",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Keyword - Zero-shot",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Keyword",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Keyword - Zero-shot",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Keyword",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Keyword - Zero-shot",
+      "metric": "acd_micro_recall",
+      "group_a": "Keyword",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Semantic - Zero-shot",
+      "metric": "acd_macro_f1",
+      "group_a": "Semantic",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Semantic - Zero-shot",
+      "metric": "acd_micro_f1",
+      "group_a": "Semantic",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Semantic - Zero-shot",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Semantic",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Semantic - Zero-shot",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Semantic",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "zero_vs_few",
+      "comparison": "Semantic - Zero-shot",
+      "metric": "acd_micro_recall",
+      "group_a": "Semantic",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "zero_vs_few",
+      "family_size": 15
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Zero-shot",
+      "metric": "acd_macro_f1",
+      "group_a": "Human",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Zero-shot",
+      "metric": "acd_micro_f1",
+      "group_a": "Human",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Zero-shot",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Human",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Zero-shot",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Human",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Zero-shot",
+      "metric": "acd_micro_recall",
+      "group_a": "Human",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Random",
+      "metric": "acd_macro_f1",
+      "group_a": "Human",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Random",
+      "metric": "acd_micro_f1",
+      "group_a": "Human",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Random",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Human",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Random",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Human",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Random",
+      "metric": "acd_micro_recall",
+      "group_a": "Human",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Keyword",
+      "metric": "acd_macro_f1",
+      "group_a": "Human",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Keyword",
+      "metric": "acd_micro_f1",
+      "group_a": "Human",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Keyword",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Human",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Keyword",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Human",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Keyword",
+      "metric": "acd_micro_recall",
+      "group_a": "Human",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Semantic",
+      "metric": "acd_macro_f1",
+      "group_a": "Human",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Semantic",
+      "metric": "acd_micro_f1",
+      "group_a": "Human",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Semantic",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Human",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Semantic",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Human",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "human_vs_llm",
+      "comparison": "Human - Semantic",
+      "metric": "acd_micro_recall",
+      "group_a": "Human",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "human_vs_llm",
+      "family_size": 20
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic - random",
+      "metric": "acd_frequent",
+      "group_a": "Semantic",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic - keyword",
+      "metric": "acd_frequent",
+      "group_a": "Semantic",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "keyword - random",
+      "metric": "acd_frequent",
+      "group_a": "Keyword",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic - random",
+      "metric": "acd_minority",
+      "group_a": "Semantic",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic - keyword",
+      "metric": "acd_minority",
+      "group_a": "Semantic",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "keyword - random",
+      "metric": "acd_minority",
+      "group_a": "Keyword",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic - random",
+      "metric": "acsc_frequent",
+      "group_a": "Semantic",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic - keyword",
+      "metric": "acsc_frequent",
+      "group_a": "Semantic",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "keyword - random",
+      "metric": "acsc_frequent",
+      "group_a": "Keyword",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic - random",
+      "metric": "acsc_minority",
+      "group_a": "Semantic",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic - keyword",
+      "metric": "acsc_minority",
+      "group_a": "Semantic",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "keyword - random",
+      "metric": "acsc_minority",
+      "group_a": "Keyword",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "random: frequent - minority",
+      "metric": "acd_gap",
+      "group_a": "Random",
+      "group_b": null,
+      "reference_zero": true,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "keyword: frequent - minority",
+      "metric": "acd_gap",
+      "group_a": "Keyword",
+      "group_b": null,
+      "reference_zero": true,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic: frequent - minority",
+      "metric": "acd_gap",
+      "group_a": "Semantic",
+      "group_b": null,
+      "reference_zero": true,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "random: frequent - minority",
+      "metric": "acsc_gap",
+      "group_a": "Random",
+      "group_b": null,
+      "reference_zero": true,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "keyword: frequent - minority",
+      "metric": "acsc_gap",
+      "group_a": "Keyword",
+      "group_b": null,
+      "reference_zero": true,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic: frequent - minority",
+      "metric": "acsc_gap",
+      "group_a": "Semantic",
+      "group_b": null,
+      "reference_zero": true,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic gap - random gap",
+      "metric": "acd_gap",
+      "group_a": "Semantic",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic gap - keyword gap",
+      "metric": "acd_gap",
+      "group_a": "Semantic",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "keyword gap - random gap",
+      "metric": "acd_gap",
+      "group_a": "Keyword",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic gap - random gap",
+      "metric": "acsc_gap",
+      "group_a": "Semantic",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "semantic gap - keyword gap",
+      "metric": "acsc_gap",
+      "group_a": "Semantic",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "frequency",
+      "comparison": "keyword gap - random gap",
+      "metric": "acsc_gap",
+      "group_a": "Keyword",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "frequency",
+      "family_size": 24
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Random",
+      "metric": "acd_macro_f1",
+      "group_a": "A_Semantic",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Random",
+      "metric": "acd_micro_f1",
+      "group_a": "A_Semantic",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Random",
+      "metric": "acd_micro_recall",
+      "group_a": "A_Semantic",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Random",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "A_Semantic",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Random",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "A_Semantic",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Keyword",
+      "metric": "acd_macro_f1",
+      "group_a": "A_Semantic",
+      "group_b": "A_Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Keyword",
+      "metric": "acd_micro_f1",
+      "group_a": "A_Semantic",
+      "group_b": "A_Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Keyword",
+      "metric": "acd_micro_recall",
+      "group_a": "A_Semantic",
+      "group_b": "A_Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Keyword",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "A_Semantic",
+      "group_b": "A_Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic - Keyword",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "A_Semantic",
+      "group_b": "A_Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword - Random",
+      "metric": "acd_macro_f1",
+      "group_a": "A_Keyword",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword - Random",
+      "metric": "acd_micro_f1",
+      "group_a": "A_Keyword",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword - Random",
+      "metric": "acd_micro_recall",
+      "group_a": "A_Keyword",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword - Random",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "A_Keyword",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword - Random",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "A_Keyword",
+      "group_b": "A_Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Seed 20260807 - Original",
+      "metric": "acd_macro_f1",
+      "group_a": "B_S_20260807",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Seed 20260807 - Original",
+      "metric": "acd_micro_f1",
+      "group_a": "B_S_20260807",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Seed 20260807 - Original",
+      "metric": "acd_micro_recall",
+      "group_a": "B_S_20260807",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Seed 20260807 - Original",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "B_S_20260807",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Seed 20260807 - Original",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "B_S_20260807",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Original",
+      "metric": "acd_macro_f1",
+      "group_a": "C_R_reverse",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Original",
+      "metric": "acd_micro_f1",
+      "group_a": "C_R_reverse",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Original",
+      "metric": "acd_micro_recall",
+      "group_a": "C_R_reverse",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Original",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "C_R_reverse",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Original",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "C_R_reverse",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Permuted - Original",
+      "metric": "acd_macro_f1",
+      "group_a": "C_R_permute",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Permuted - Original",
+      "metric": "acd_micro_f1",
+      "group_a": "C_R_permute",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Permuted - Original",
+      "metric": "acd_micro_recall",
+      "group_a": "C_R_permute",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Permuted - Original",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "C_R_permute",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Permuted - Original",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "C_R_permute",
+      "group_b": "random_seed_11",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Permuted",
+      "metric": "acd_macro_f1",
+      "group_a": "C_R_reverse",
+      "group_b": "C_R_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Permuted",
+      "metric": "acd_micro_f1",
+      "group_a": "C_R_reverse",
+      "group_b": "C_R_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Permuted",
+      "metric": "acd_micro_recall",
+      "group_a": "C_R_reverse",
+      "group_b": "C_R_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Permuted",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "C_R_reverse",
+      "group_b": "C_R_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Random: Reversed - Permuted",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "C_R_reverse",
+      "group_b": "C_R_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Original",
+      "metric": "acd_macro_f1",
+      "group_a": "C_K_reverse",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Original",
+      "metric": "acd_micro_f1",
+      "group_a": "C_K_reverse",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Original",
+      "metric": "acd_micro_recall",
+      "group_a": "C_K_reverse",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Original",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "C_K_reverse",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Original",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "C_K_reverse",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Permuted - Original",
+      "metric": "acd_macro_f1",
+      "group_a": "C_K_permute",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Permuted - Original",
+      "metric": "acd_micro_f1",
+      "group_a": "C_K_permute",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Permuted - Original",
+      "metric": "acd_micro_recall",
+      "group_a": "C_K_permute",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Permuted - Original",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "C_K_permute",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Permuted - Original",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "C_K_permute",
+      "group_b": "keyword_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Permuted",
+      "metric": "acd_macro_f1",
+      "group_a": "C_K_reverse",
+      "group_b": "C_K_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Permuted",
+      "metric": "acd_micro_f1",
+      "group_a": "C_K_reverse",
+      "group_b": "C_K_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Permuted",
+      "metric": "acd_micro_recall",
+      "group_a": "C_K_reverse",
+      "group_b": "C_K_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Permuted",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "C_K_reverse",
+      "group_b": "C_K_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Keyword: Reversed - Permuted",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "C_K_reverse",
+      "group_b": "C_K_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Original",
+      "metric": "acd_macro_f1",
+      "group_a": "C_S_reverse",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Original",
+      "metric": "acd_micro_f1",
+      "group_a": "C_S_reverse",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Original",
+      "metric": "acd_micro_recall",
+      "group_a": "C_S_reverse",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Original",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "C_S_reverse",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Original",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "C_S_reverse",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Permuted - Original",
+      "metric": "acd_macro_f1",
+      "group_a": "C_S_permute",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Permuted - Original",
+      "metric": "acd_micro_f1",
+      "group_a": "C_S_permute",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Permuted - Original",
+      "metric": "acd_micro_recall",
+      "group_a": "C_S_permute",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Permuted - Original",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "C_S_permute",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Permuted - Original",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "C_S_permute",
+      "group_b": "semantic_fixed_5",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Permuted",
+      "metric": "acd_macro_f1",
+      "group_a": "C_S_reverse",
+      "group_b": "C_S_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Permuted",
+      "metric": "acd_micro_f1",
+      "group_a": "C_S_reverse",
+      "group_b": "C_S_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Permuted",
+      "metric": "acd_micro_recall",
+      "group_a": "C_S_reverse",
+      "group_b": "C_S_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Permuted",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "C_S_reverse",
+      "group_b": "C_S_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "sensitivity",
+      "comparison": "Semantic: Reversed - Permuted",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "C_S_reverse",
+      "group_b": "C_S_permute",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 65
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Zero-shot",
+      "metric": "acd_macro_f1",
+      "group_a": "Query-dependent",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Zero-shot",
+      "metric": "acd_micro_f1",
+      "group_a": "Query-dependent",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Zero-shot",
+      "metric": "acd_micro_recall",
+      "group_a": "Query-dependent",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Zero-shot",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Query-dependent",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Zero-shot",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Query-dependent",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Zero-shot",
+      "metric": "emr",
+      "group_a": "Query-dependent",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Random",
+      "metric": "acd_macro_f1",
+      "group_a": "Query-dependent",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Random",
+      "metric": "acd_micro_f1",
+      "group_a": "Query-dependent",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Random",
+      "metric": "acd_micro_recall",
+      "group_a": "Query-dependent",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Random",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Query-dependent",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Random",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Query-dependent",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Random",
+      "metric": "emr",
+      "group_a": "Query-dependent",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Keyword",
+      "metric": "acd_macro_f1",
+      "group_a": "Query-dependent",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Keyword",
+      "metric": "acd_micro_f1",
+      "group_a": "Query-dependent",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Keyword",
+      "metric": "acd_micro_recall",
+      "group_a": "Query-dependent",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Keyword",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Query-dependent",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Keyword",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Query-dependent",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Keyword",
+      "metric": "emr",
+      "group_a": "Query-dependent",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Semantic",
+      "metric": "acd_macro_f1",
+      "group_a": "Query-dependent",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Semantic",
+      "metric": "acd_micro_f1",
+      "group_a": "Query-dependent",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Semantic",
+      "metric": "acd_micro_recall",
+      "group_a": "Query-dependent",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Semantic",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "Query-dependent",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Semantic",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "Query-dependent",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "retrieval",
+      "comparison": "Query-dependent - Semantic",
+      "metric": "emr",
+      "group_a": "Query-dependent",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 24
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Zero-shot",
+      "metric": "acd_macro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Zero-shot",
+      "metric": "acd_micro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Zero-shot",
+      "metric": "acd_micro_recall",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Zero-shot",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Zero-shot",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Zero-shot",
+      "metric": "emr",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Zero-shot",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Random",
+      "metric": "acd_macro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Random",
+      "metric": "acd_micro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Random",
+      "metric": "acd_micro_recall",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Random",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Random",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Random",
+      "metric": "emr",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Random",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Keyword",
+      "metric": "acd_macro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Keyword",
+      "metric": "acd_micro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Keyword",
+      "metric": "acd_micro_recall",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Keyword",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Keyword",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Keyword",
+      "metric": "emr",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Keyword",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Semantic",
+      "metric": "acd_macro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Semantic",
+      "metric": "acd_micro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Semantic",
+      "metric": "acd_micro_recall",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Semantic",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Semantic",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Semantic",
+      "metric": "emr",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Semantic",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Query-dependent",
+      "metric": "acd_macro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Query-dependent",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Query-dependent",
+      "metric": "acd_micro_f1",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Query-dependent",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Query-dependent",
+      "metric": "acd_micro_recall",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Query-dependent",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Query-dependent",
+      "metric": "acsc_macro_f1_gold",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Query-dependent",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Query-dependent",
+      "metric": "acsc_macro_f1_detected",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Query-dependent",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "transformer",
+      "comparison": "XLM-RoBERTa - Query-dependent",
+      "metric": "emr",
+      "group_a": "XLM-RoBERTa",
+      "group_b": "Query-dependent",
+      "reference_zero": false,
+      "sampling_family": "additional",
+      "family_size": 30
+    },
+    {
+      "family": "zero_frequency",
+      "comparison": "Zero-shot: frequent - minority",
+      "metric": "acd_gap",
+      "group_a": "Zero-shot",
+      "group_b": null,
+      "reference_zero": true,
+      "sampling_family": "additional",
+      "family_size": 2
+    },
+    {
+      "family": "zero_frequency",
+      "comparison": "Zero-shot: frequent - minority",
+      "metric": "acsc_gap",
+      "group_a": "Zero-shot",
+      "group_b": null,
+      "reference_zero": true,
+      "sampling_family": "additional",
+      "family_size": 2
+    }
+  ]
+}

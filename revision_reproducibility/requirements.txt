@@ -1,0 +1,5 @@
+# Core dependencies verified during local reproduction.
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.4.2
+threadpoolctl==3.6.0

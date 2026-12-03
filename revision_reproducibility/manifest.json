@@ -1,0 +1,68 @@
+{
+  "bootstrap_replicates": 10000,
+  "complete_data_bearing_prompts_included": false,
+  "core_dependencies": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.4.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "discarded_bootstrap_replicates": 0,
+  "evaluation_configurations": 30,
+  "evaluation_reviews": 400,
+  "file_hashes_sha256": {
+    "additional_selection.py": "da56b17546c255302fada68a409ee9760ad308e8905fbdf0fa4a8a271478e8e4",
+    "analysis_plan.json": "5aa34b70f94b314c0c8948f42410785340c96f6061b117726706eb340168c709",
+    "bootstrap.py": "8a7995c006aa05f0707928b4dc2d53c7a0fe216c0e076563523e8e0365965e02",
+    "cand.csv": "fa4bc30add717baf8e52578a8332e795529a1438f845ef0f6da4457a137c737b",
+    "eval.csv": "f70e5e623c89bc035c158fa31d4b61d3427c1dd730524d76a9794abbc24f378d",
+    "evaluation.py": "e7cfebd1dc3a3fcb4fa83969c817225a0faae1d868c02330462a63e0b74c5f70",
+    "flags.csv": "b37615bae671f2cd72a915246f8c59fea5b284145f0261221ae9ec733be81967",
+    "orig.csv": "4d040c8674c70bcb6087820f2a741bb72f90641c85b00e5b302ced805ad00e1e",
+    "pools.csv": "9c0f1cfb03638a0ed51cb7f19a8ab3ea4e6dd77fe7a9cbf5980c68eb7a049e86",
+    "preprocess.py": "3e21fe5bd0df5785d8f194c839b92b03980e50d743ea20500b2484adc78b9b64",
+    "prompt.py": "b10c71510d7982e6f0ff5fa95394f462666f520883e442f1d0361ad7bff9f871",
+    "prompt_config.json": "66dae84178557e0c00100f473e44d1d5b3aaf8629b08be173bedced61977509d",
+    "requirements.txt": "a2d21fea743bcc22d4985a046c2c8928dba845c9fb934b0be722beac87465e49",
+    "retrieval.csv": "32ae97c5775ac0efe99ab7ed45bcbb216ee77a94590108a558f200ef4788209e",
+    "run_analysis.py": "5f46bb81b81043d1bc53689f374991464ec303b278300221a4a18d1da6b40e8f",
+    "selection.py": "e43514656e28c51a26d25366c4b159d36f95bc88ca4dcb5d14a941ea333b8589",
+    "sens.csv": "43576d22c66e658787c7a6ac1d5f7b075d3b09dc03fda83219e2fc4efc8db7a7",
+    "xlmr.csv": "ae24196ce4ecc8866e9fd7e3bdfc7019ec9daacb2efc97f914d8e6cbe803207d",
+    "README.md": "963f95e31fa01c329444c1b1473dc1df1eb6e0b5be8eff176136329428e570b7"
+  },
+  "github_upload_performed": false,
+  "individual_annotations_included": false,
+  "individual_predictions_included": false,
+  "optional_dependencies": {
+    "openpyxl": "3.1.5",
+    "sentence-transformers": "3.4.1",
+    "torch": "2.8.0",
+    "transformers": "4.57.6"
+  },
+  "overall_metric_values": 420,
+  "public_dataset_correspondence_verified": true,
+  "python_version": "3.9.12",
+  "redistribution_permissions_confirmed": false,
+  "review_texts_included": false,
+  "statistical_contrasts": 180,
+  "status": "public_copy_prepared_pending_upload",
+  "published_dataset_review_ids_matched": 1721,
+  "candidate_ids_matched": 200,
+  "evaluation_ids_matched": 400,
+  "transformer_ids_matched": 1055,
+  "dataset_source_mappings_included": false,
+  "source_identifier_release_authorized_by_user": false,
+  "annotation_comparison": {
+    "candidate": {
+      "labels_compared": 1200,
+      "different_labels": 37,
+      "reviews_with_differences": 27
+    },
+    "evaluation": {
+      "labels_compared": 2400,
+      "different_labels": 25,
+      "reviews_with_differences": 21
+    }
+  }
+}
